@@ -106,6 +106,4 @@ Project/
 
 <br/>
 
-## 팀 — KCCI On Device AI 1기 4팀
 
-오로성 · 안정현 · 김민수 · 윤정원 · 곽은찬
